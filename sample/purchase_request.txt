@@ -1,0 +1,15 @@
+PURCHASE REQUEST
+Reference : PR-2026-0142
+Date      : 2026-12-08
+
+Requested by : Omar Saleh, IT Department
+Item         : 10 laptops for the IT training lab
+Supplier     : Northwind Computers
+Amount       : 8,500.00 USD
+Budget line  : IT-EQUIP-Q4
+
+Justification:
+The current lab machines are seven years old and cannot run the
+software required for next term's courses.
+
+Approval required from: Finance Manager
